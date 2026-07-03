@@ -1,0 +1,12 @@
+Source: ros-jazzy-cheese
+Section: misc
+Priority: optional
+Maintainer: "Howard" <makubex49@gmail.com>
+Build-Depends: debhelper (>= 9.0.0), libopencv-dev, nlohmann-json3-dev, ros-jazzy-ament-cmake, ros-jazzy-ament-lint-auto <!nocheck>, ros-jazzy-ament-lint-common <!nocheck>, ros-jazzy-cheese-interfaces, ros-jazzy-cv-bridge, ros-jazzy-rclcpp, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-ros-workspace
+Homepage: https://github.com/HowardWhile/ros2_cheese
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-cheese
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libopencv-dev, nlohmann-json3-dev, ros-jazzy-cheese-interfaces, ros-jazzy-cv-bridge, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-rclcpp, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-std-srvs, ros-jazzy-ros-workspace
+Description: Trigger-based image capture node for raw and compressed camera topics.
