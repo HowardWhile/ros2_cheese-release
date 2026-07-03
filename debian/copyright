@@ -1,0 +1,9 @@
+Format: Bloom subset of https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: cheese_interfaces
+Upstream-Contact: https://github.com/HowardWhile/ros2_cheese/issues
+Source: https://github.com/HowardWhile/ros2_cheese.git
+
+Files: See file headers in repository for details
+Copyright: See package copyright in source code for details
+License: MIT
+ See repository for full license text
